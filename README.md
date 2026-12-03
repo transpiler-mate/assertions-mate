@@ -20,9 +20,9 @@ Documentation follows the Diataxis framework:
 - Reference: technical contracts and interfaces
 - Explanation: design rationale and concepts
 
-> [!WARNING]
-> Python 3.10 reached end of life (EOL) on October 1, 2026.
-> `assertions-mate` requires Python 3.11 and above since release `0.11.0`.   
+> [!IMPORTANT]
+> As of version 0.12.0, Python 3.10 support has been removed because it has
+> reached end of life (EOL). Python 3.15 is now supported.
 
 ## Why Use It
 
@@ -40,7 +40,7 @@ pip install -e .
 
 ### Runtime requirements
 
-- Python `>= 3.10`
+- Python `>= 3.11`
 - Dependencies are managed in `pyproject.toml`
 
 ## Command Line Usage

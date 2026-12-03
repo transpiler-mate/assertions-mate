@@ -53,7 +53,7 @@ dependencies = [
   "regopy>=1.5.2",
   "requests>=2.34.2",
   "http-apis-problems-detail>=2.0.0",
-  "transpiler-mate-api>=1.0.0",
+  "transpiler-mate-api>=1.1.0",
 ]
 
 # ---------------------------------------------------------------------------

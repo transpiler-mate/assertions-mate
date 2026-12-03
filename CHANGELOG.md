@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-03
+
+### Changed
+
+- Bump the package minor version from 0.11.0 to 0.12.0.
+- Retain the Python 3.11 minimum and Python 3.11–3.15 classifiers.
+- Retain the Python 3.11–3.15 Hatch test and package workflow matrices.
+- Remove the local editable `transpiler-mate-api` override from `[tool.uv.sources]`.
+- Document Python version support in the README and documentation landing page with notices for version 0.12.0.
+
 ## [0.11.0] - 2026-11-16
 
 ### Added
@@ -163,7 +173,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fixed documentation build issues around PlantUML and MkDocs plugin configuration.
 - Fixed API documentation generation and schema behavior according to canonical CWL practices.
 
-[Unreleased]: https://github.com/Terradue/assertions-mate/compare/v0.11.0...develop
+[Unreleased]: https://github.com/Terradue/assertions-mate/compare/v0.12.0...develop
+[0.12.0]: https://github.com/Terradue/assertions-mate/compare/v0.11.0...v0.12.0
 [0.11.0]: https://github.com/Terradue/assertions-mate/compare/v0.10.1...v0.11.0
 [0.10.1]: https://github.com/Terradue/assertions-mate/compare/v0.10.0...v0.10.1
 [0.10.0]: https://github.com/Terradue/assertions-mate/compare/v0.9.0...v0.10.0
