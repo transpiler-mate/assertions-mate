@@ -8,10 +8,10 @@ It supports three validation families:
 - Rego policy queries (OPA)
 - CQL2 filter expressions
 
-!!! warning "Python 3.10 no longer supported"
+!!! important "Python version support"
 
-   Python 3.10 reached end of life (EOL) on October 1, 2026.
-   `assertions-mate` requires Python 3.11 and above since release `0.11.0`.
+    As of version 0.12.0, Python 3.10 support has been removed because it has
+    reached end of life (EOL). Python 3.15 is now supported.
 
 ## Start Here
 
